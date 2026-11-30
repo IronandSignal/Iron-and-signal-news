@@ -1,78 +1,78 @@
 {
-  "week": "Week of Nov 23, 2026",
-  "updated": "2026-11-23",
+  "week": "Week of Nov 30, 2026",
+  "updated": "2026-11-30",
   "stories": [
     {
       "category": "Construction",
-      "url": "https://www.enr.com/articles/64378-ny-power-authority-shortlists-ten-firms-to-build-new-nuclear-plants",
-      "image": "1689456852106-f9531a517c8b",
-      "text": "NYPA narrowed 21 applicants to 10 developers, including Holtec, TerraPower and X-energy, for the first 1 GW of New York's planned nuclear buildout.",
+      "url": "https://www.enr.com/articles/64406-texas-authorizes-10-block-258-gw-power-plant-for-ai-campus",
+      "image": "1731865747195-ecb66c1ccbda",
+      "text": "Texas regulators approved a 2.58-GW, 620-engine gas plant to power Vantage Data Centers' planned $25B AI campus near Abilene.",
       "source": "ENR",
-      "date": "Nov 19"
+      "date": "Nov 25"
     },
     {
       "category": "Heavy Civil",
-      "url": "https://www.constructiondive.com/news/skanska-traylor-bros-new-jersey-rail-bridge/875098/",
-      "image": "1701795785443-aa6878aaa5b6",
-      "text": "Skanska and Traylor Bros. finished the $1.6B Portal North Bridge, replacing a 116-year-old Hackensack River swing span on the Northeast Corridor.",
-      "source": "Construction Dive",
-      "date": "Nov 18"
+      "url": "https://www.enr.com/articles/64403-jacobs-to-modify-dfw-skylink-structures-for-4b-terminal-expansion",
+      "image": "1757030689772-1c1b8f06c4aa",
+      "text": "DFW Airport expanded Jacobs' contract to rework Skylink train bridges so taxi lanes can run underneath for the $4B, 31-gate Terminal F.",
+      "source": "ENR",
+      "date": "Nov 25"
     },
     {
       "category": "Heavy Civil",
-      "url": "https://www.enr.com/articles/64380-senate-passes-permitting-reform-bill-to-speed-infrastructure-construction",
-      "image": "1757731054066-ecfc2389146d",
-      "text": "A permitting overhaul cleared the Senate 62-33, putting a 150-day clock on many environmental lawsuits; the House takes it up next.",
+      "url": "https://www.enr.com/articles/64399-vietnam-breaks-ground-on-970m-lach-huyen-port-expansion",
+      "image": "1590497008432-598f04441de8",
+      "text": "Vietnam started work on a $970M Lach Huyen port expansion adding about 5,900 feet of quay, with the first two berths due in 2028.",
       "source": "ENR",
-      "date": "Nov 20"
+      "date": "Nov 24"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.gpsworld.com/canada-lags-in-geodetic-infrastructure/",
-      "image": "1766830110938-0ea8a6d78ecb",
-      "text": "An expert panel found Canada short on geodetic ground stations, with thin GNSS coverage in the North and heavy reliance on foreign positioning systems.",
-      "source": "GPS World",
-      "date": "Nov 22"
-    },
-    {
-      "category": "Geospatial",
-      "url": "https://insidegnss.com/eutelsat-network-solutions-adds-alternative-pnt-to-60-million-plus-space-force-leo-award/",
-      "image": "1661945072487-bf771c03851c",
-      "text": "Eutelsat's US defense arm will bundle backup positioning and timing with OneWeb satellite links under a Space Force deal worth over $60M.",
+      "url": "https://insidegnss.com/focalpoint-takes-s-gnss-beyond-automotive-to-robots-drones-and-smart-cities/",
+      "image": "1788145586652-b32eecd63200",
+      "text": "FocalPoint is taking its S-GNSS positioning software past cars into delivery drones, mobile robots, micromobility and smart-city systems.",
       "source": "Inside GNSS",
-      "date": "Nov 18"
+      "date": "Nov 25"
     },
     {
       "category": "Geospatial",
-      "url": "https://insidegnss.com/japan-dx-antenna-unveils-sub-30-g-four-frequency-gnss-antenna-for-drones/",
-      "image": "1762707867281-2ffc60c8bbb3",
-      "text": "Japan's DX Antenna built a featherweight four-band GNSS antenna for survey and farm drones that also picks up Michibiki correction signals.",
+      "url": "https://insidegnss.com/safran-electronics-defense-launches-microgeonyx-m-its-new-compact-inertial-navigation-system-for-next-gen-naval-platforms/",
+      "image": "1508530786855-dfea35260b8d",
+      "text": "Safran introduced MicroGEONYX M, a compact inertial navigation unit aimed at autonomous and next-generation naval vessels.",
       "source": "Inside GNSS",
-      "date": "Nov 19"
+      "date": "Nov 24"
+    },
+    {
+      "category": "Geospatial",
+      "url": "https://insidegnss.com/belgian-defense-lays-out-new-funding-for-autonomous-navigation/",
+      "image": "1446776811953-b23d57bd21aa",
+      "text": "Belgium's defense ministry, BELSPO and ESA are funding two technologies that let spacecraft navigate when satellite signals aren't available.",
+      "source": "Inside GNSS",
+      "date": "Nov 23"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/miners-drill-more-but-raise-28-less-money/1003898112/",
-      "image": "1610375461246-83df859d849d",
-      "text": "Mining fundraising dropped 28% to about $9.8B last quarter even as companies reported a record number of drill holes, per S&P Global data.",
+      "url": "https://www.northernminer.com/news/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/1003898366/",
+      "image": "1604506522146-316c8bedd874",
+      "text": "Rio Tinto sent its first Simandou iron ore shipment to Europe, opening a new market for the Guinea mine beyond China.",
       "source": "Northern Miner",
-      "date": "Nov 20"
+      "date": "Nov 27"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/gold-price-falls-nears-3500-as-miners-costs-rise-at-record-pace/1003898076/",
-      "image": "1737815914093-becb6c9ac064",
-      "text": "Gold slid to its weakest level in 14 months while producers' all-in sustaining costs jumped 22% year over year, squeezing margins.",
+      "url": "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+      "image": "1584715787746-75b93b83bf14",
+      "text": "Cobalt prices surged about 33% after Congo announced another export ban, its second in under two years.",
       "source": "Northern Miner",
-      "date": "Nov 20"
+      "date": "Nov 26"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/angola-plans-us180-million-for-de-beers-stake/1003898116/",
-      "image": "1736855719599-c0298b8faf95",
-      "text": "Angola's state diamond firm Endiama says it will pay roughly $180M for 10% of De Beers as Anglo American works toward an exit.",
+      "url": "https://www.northernminer.com/news/harmony-turns-to-copper-as-gold-options-narrow-at-hom/1003898278/",
+      "image": "1655549136009-6aa6ff5de57e",
+      "text": "With fewer gold growth options in South Africa, Harmony Gold is looking to Australian copper to expand.",
       "source": "Northern Miner",
-      "date": "Nov 20"
+      "date": "Nov 26"
     }
   ]
 }
