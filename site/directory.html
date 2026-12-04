@@ -275,7 +275,7 @@ var la=st&&(a.state===st||(a.states.indexOf(st)>-1))?1:0,lb=st&&(b.state===st||(
 $('d-count').textContent=L.length+' compan'+(L.length===1?'y':'ies')+(st?' serving '+ST[st]:'');
 $('d-grid').innerHTML=L.length?L.map(card).join(''):'<div class="empty" style="grid-column:1/-1"><h3>No companies match yet</h3><p>Try fewer filters, or tell us who we are missing and we will add them.</p><a class="btn1" href="/list-your-company">Add a Company →</a></div>';
 document.querySelectorAll('.idr .cchip').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-cat')===cat)});
-var p=new URLSearchParams(location.search);['q','category','industry','type','state','country'].forEach(function(k){p.delete(k)});if(q)p.set('q',q);if(cat)p.set('category',cat);if(ind)p.set('industry',ind);if(ty)p.set('type',ty);if(st)p.set('state',st);if(cty)p.set('country',cty);var u=location.pathname+(p.toString()?'?'+p:'');history.replaceState(history.state,'',u)}
+var p=new URLSearchParams(location.search);['q','category','industry','type','state','country'].forEach(function(k){p.delete(k)});if(q)p.set('q',q);if(cat)p.set('category',cat);if(ind)p.set('industry',ind);if(ty)p.set('type',ty);if(st)p.set('state',st);if(cty)p.set('country',cty);var u=location.pathname+(p.toString()?'?'+p:'');try{history.replaceState(history.state,'',u)}catch(x){}}
 function profile(id,push){var c=C.filter(function(x){return x.id===id})[0];if(!c)return;var r=rating(c);
 var area=c.states.indexOf('ALL')>-1?(c.countries.indexOf('Global')>-1?'Worldwide':c.countries.join(', ')):c.states.map(function(s){return ST[s]||s}).join(', ');
 var revs=r.list.length?r.list.map(function(v){var s='';for(var i=1;i<=5;i++)s+='<i'+(i<=v.rating?'':' class="off"')+'>★</i>';return '<div class="rev"><span class="stars">'+s+'</span><h4>'+e(v.title)+'</h4><p>'+e(v.text)+'</p><div class="who">'+e([v.reviewer,v.role,v.loc,v.date].filter(Boolean).join(' · '))+'</div></div>'}).join(''):'<p>No reviews yet. Have you worked with '+e(c.name)+'? Be the first to share how it went.</p>';
@@ -287,8 +287,8 @@ $('d-pcard').innerHTML='<div class="phead"><button class="x" type="button" aria-
 '<div class="pcta"><p><b>Weighing '+e(c.name)+' against other options?</b> Book a one-on-one with our team for an independent second opinion before you buy.</p><a class="btn1" href="/appointments">Book a Consultation →</a></div>'+
 '<p class="fine" style="margin:0">Profile info comes from public sources and may be out of date. '+e(c.name)+' is not affiliated with Iron &amp; Signal unless marked Verified.</p></div>';
 $('d-pov').classList.add('open');document.documentElement.style.overflow='hidden';$('d-pcard').querySelector('.x').onclick=close;
-if(push){var p=new URLSearchParams(location.search);p.set('c',id);history.pushState({c:id},'',location.pathname+'?'+p)}document.title=c.name+' — Iron & Signal Directory'}
-function close(back){$('d-pov').classList.remove('open');document.documentElement.style.overflow='';document.title='Construction Tech Company Directory — Iron & Signal';var p=new URLSearchParams(location.search);if(p.has('c')){p.delete('c');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''))}}
+if(push){var p=new URLSearchParams(location.search);p.set('c',id);try{history.pushState({c:id},'',location.pathname+'?'+p)}catch(x){}}document.title=c.name+' — Iron & Signal Directory'}
+function close(back){$('d-pov').classList.remove('open');document.documentElement.style.overflow='';document.title='Construction Tech Company Directory — Iron & Signal';var p=new URLSearchParams(location.search);if(p.has('c')){p.delete('c');try{history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''))}catch(x){}}}
 $('d-pov').addEventListener('click',function(ev){if(ev.target===this)close()});
 addEventListener('keydown',function(ev){if(ev.key==='Escape')close()});
 addEventListener('popstate',function(){var c=new URLSearchParams(location.search).get('c');if(c)profile(c,false);else close()});
