@@ -82,44 +82,60 @@ section.page-section:has(.ihp) .content-wrapper{padding:0 !important;max-width:n
 .ihp .cchip:hover,.ihp .cchip.on{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,28,48,.25);outline:3px solid var(--gold);outline-offset:-3px}
 @media (max-width:767px){.ihp .cchips{grid-template-columns:1fr 1fr}.ihp .cchip span{font-size:.85rem}}
 .ihp .btn2.dk{color:var(--navy) !important;border-color:var(--navy)}.ihp .btn2.dk:hover{background:var(--navy);color:#fff !important}
+.ihp .hsearch{display:flex;gap:10px;flex-wrap:wrap;background:#fff;border-radius:14px;padding:10px;max-width:720px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.ihp .hsearch input,.ihp .hsearch select{flex:1 1 200px;min-width:0;border:0;border-radius:8px;padding:14px;font:inherit;font-size:1rem;color:var(--navy);background:#f3f4f6;-webkit-appearance:none;appearance:none}
+.ihp .hsearch select{flex:0 1 200px}
+.ihp .hsearch button{flex:0 0 auto;border:0;border-radius:999px;background:var(--gold);color:var(--navy);font:inherit;font-weight:700;padding:14px 26px;cursor:pointer}
+.ihp .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ihp .two .ad{flex-direction:column;align-items:flex-start;height:100%}
+.ihp .two .ad h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+@media (max-width:900px){.ihp .two{grid-template-columns:1fr}}
+@media (max-width:767px){.ihp .hsearch button{width:100%}}
 </style>
 <div class="ihp">
 
 <section class="bleed hero"><div class="wrap">
-<p class="eyebrow">Independent reviews · Equipment marketplace · Industry news</p>
+<p class="eyebrow">Construction · Survey · Mining Directory</p>
 <h1>Where Iron Meets Insight</h1>
-<p class="sub">Straight top-6 picks on the drones, machine control, survey gear, software and autonomy that actually perform on the jobsite and in the pit.</p>
-<div class="btns"><a class="btn1" href="/solutions">Explore Reviewed Categories →</a><a class="btn2" href="/marketplace">Shop the Marketplace</a></div>
+<p class="sub">Find the companies behind construction, survey and mining tech. Search by category and region, read reviews from people who run the gear, and leave your own.</p>
+<form class="hsearch" action="/directory" method="get"><input type="search" name="q" placeholder="Company, product or keyword" aria-label="Search the directory"><select name="state" aria-label="State" id="ihp-st"><option value="">Anywhere</option></select><button type="submit">Search</button></form>
+<div class="btns" style="margin-top:22px"><a class="btn1" href="/directory">Browse the Directory →</a><a class="btn2" href="/write-a-review">Write a Review</a></div>
 </div></section>
 
 <section class="bleed nums"><div class="wrap">
-<div class="num"><b>13</b><span>Tech categories</span></div>
-<div class="num"><b>78</b><span>Products ranked</span></div>
+<div class="num"><b id="ihp-nc">50+</b><span>Companies listed</span></div>
+<div class="num"><b>12</b><span>Tech categories</span></div>
+<div class="num"><b>Free</b><span>To list your company</span></div>
 <div class="num"><b>Weekly</b><span>Industry news, every Monday</span></div>
-<div class="num"><b>$0</b><span>To list your equipment</span></div>
 </div></section>
 
 <section class="sec"><div class="wrap">
-<p class="kick">What we cover</p>
-<h2>Pick a category. Get the top 6.</h2>
-<p class="lead">Every category has a ranked top 6, a comparison table and a short, honest take on each pick.</p>
+<div class="headrow"><div><p class="kick">Company Directory</p><h2>Find the right partner.</h2></div><a class="more" href="/directory">See all companies →</a></div>
+<p class="lead" style="margin-top:-18px">Manufacturers, dealers, software, rental and service companies, with community reviews from contractors, surveyors and mine crews.</p>
+<div class="cchips"><a class="cchip" href="/directory?category=Machine%20Control#search" data-dcat="Machine Control"><span>Machine Control</span><em></em></a><a class="cchip" href="/directory?category=Survey%20%26%20GNSS#search" data-dcat="Survey &amp; GNSS"><span>Survey &amp; GNSS</span><em></em></a><a class="cchip" href="/directory?category=LiDAR%20%26%20Scanning#search" data-dcat="LiDAR &amp; Scanning"><span>LiDAR &amp; Scanning</span><em></em></a><a class="cchip" href="/directory?category=Lasers%20%26%20Levels#search" data-dcat="Lasers &amp; Levels"><span>Lasers &amp; Levels</span><em></em></a><a class="cchip" href="/directory?category=Drones#search" data-dcat="Drones"><span>Drones</span><em></em></a><a class="cchip" href="/directory?category=Software#search" data-dcat="Software"><span>Software</span><em></em></a><a class="cchip" href="/directory?category=Autonomy%20%26%20Robotics#search" data-dcat="Autonomy &amp; Robotics"><span>Autonomy &amp; Robotics</span><em></em></a><a class="cchip" href="/directory?category=Layout%20%26%20Field%20Robotics#search" data-dcat="Layout &amp; Field Robotics"><span>Layout &amp; Field Robotics</span><em></em></a><a class="cchip" href="/directory?category=Heavy%20Equipment#search" data-dcat="Heavy Equipment"><span>Heavy Equipment</span><em></em></a><a class="cchip" href="/directory?category=Mining%20Technology#search" data-dcat="Mining Technology"><span>Mining Technology</span><em></em></a><a class="cchip" href="/directory?category=Dealers%20%26%20Service#search" data-dcat="Dealers &amp; Service"><span>Dealers &amp; Service</span><em></em></a><a class="cchip" href="/directory?category=Rental#search" data-dcat="Rental"><span>Rental</span><em></em></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="kick">Buyer's Guides</p>
+<h2>Know what to look for.</h2>
+<p class="lead">Plain-English guides to each tech category: what it does, the questions to ask and the names worth knowing before you buy.</p>
 <div class="cats">
-<a class="cat" href="/solutions/drones"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="19" y="20" width="10" height="8" rx="2"/><path d="M19 21l-8-8M29 21l8-8M19 27l-8 8M29 27l8 8"/><ellipse cx="9" cy="11" rx="6" ry="2"/><ellipse cx="39" cy="11" rx="6" ry="2"/><ellipse cx="9" cy="37" rx="6" ry="2"/><ellipse cx="39" cy="37" rx="6" ry="2"/></svg><p class="t">Drones</p><p class="d">Survey UAVs and ground robots (UGVs).</p></div><span class="go">TOP PICKS →</span></a>
-<a class="cat" href="/solutions/on-machine"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="37" width="26" height="7" rx="3.5"/><path d="M5 37v-9h18v9"/><path d="M14 28v-8h7l2 8"/><path d="M21 25l11-14 10 9"/><path d="M42 20l3 7h-7z"/><path d="M9 28v-6"/><path d="M11 18a4 4 0 0 1 3 3M12 13a8 8 0 0 1 6 6"/></svg><p class="t">On-Machine</p><p class="d">2D and 3D machine control in the cab.</p></div><span class="go">TOP PICKS →</span></a>
-<a class="cat" href="/solutions/off-machine"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="5" width="16" height="13" rx="2"/><circle cx="24" cy="11.5" r="3"/><path d="M20 18v3h8v-3M24 21l-11 22M24 21l11 22M24 21v22"/></svg><p class="t">Off-Machine</p><p class="d">Total stations, scanners, controllers, lasers.</p></div><span class="go">TOP PICKS →</span></a>
-<a class="cat" href="/solutions/software"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="38" height="26" rx="2.5"/><path d="M18 41h12M24 33v8"/><path d="M11 26l7-7 6 4 9-9"/><path d="M29 14h4v4"/></svg><p class="t">Software</p><p class="d">Photogrammetry, LiDAR, sonar, fleet management.</p></div><span class="go">TOP PICKS →</span></a>
-<a class="cat" href="/solutions/autonomous"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h26l-2 13H7z"/><path d="M28 19h11"/><path d="M33 29v-7h7l4 4v6"/><path d="M3 32h41"/><circle cx="13" cy="38" r="5"/><circle cx="36" cy="38" r="5"/><path d="M39 12a4 4 0 0 1 4 4M39 7a9 9 0 0 1 9 9"/></svg><p class="t">Autonomous</p><p class="d">OEM and retrofit autonomy for haulage and earthmoving.</p></div><span class="go">TOP PICKS →</span></a>
+<a class="cat" href="/solutions/drones"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="19" y="20" width="10" height="8" rx="2"/><path d="M19 21l-8-8M29 21l8-8M19 27l-8 8M29 27l8 8"/><ellipse cx="9" cy="11" rx="6" ry="2"/><ellipse cx="39" cy="11" rx="6" ry="2"/><ellipse cx="9" cy="37" rx="6" ry="2"/><ellipse cx="39" cy="37" rx="6" ry="2"/></svg><p class="t">Drones</p><p class="d">Survey UAVs and ground robots (UGVs).</p></div><span class="go">READ GUIDE →</span></a>
+<a class="cat" href="/solutions/on-machine"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="37" width="26" height="7" rx="3.5"/><path d="M5 37v-9h18v9"/><path d="M14 28v-8h7l2 8"/><path d="M21 25l11-14 10 9"/><path d="M42 20l3 7h-7z"/><path d="M9 28v-6"/><path d="M11 18a4 4 0 0 1 3 3M12 13a8 8 0 0 1 6 6"/></svg><p class="t">On-Machine</p><p class="d">2D and 3D machine control in the cab.</p></div><span class="go">READ GUIDE →</span></a>
+<a class="cat" href="/solutions/off-machine"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="5" width="16" height="13" rx="2"/><circle cx="24" cy="11.5" r="3"/><path d="M20 18v3h8v-3M24 21l-11 22M24 21l11 22M24 21v22"/></svg><p class="t">Off-Machine</p><p class="d">Total stations, scanners, controllers, lasers.</p></div><span class="go">READ GUIDE →</span></a>
+<a class="cat" href="/solutions/software"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="38" height="26" rx="2.5"/><path d="M18 41h12M24 33v8"/><path d="M11 26l7-7 6 4 9-9"/><path d="M29 14h4v4"/></svg><p class="t">Software</p><p class="d">Photogrammetry, LiDAR, sonar, fleet management.</p></div><span class="go">READ GUIDE →</span></a>
+<a class="cat" href="/solutions/autonomous"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h26l-2 13H7z"/><path d="M28 19h11"/><path d="M33 29v-7h7l4 4v6"/><path d="M3 32h41"/><circle cx="13" cy="38" r="5"/><circle cx="36" cy="38" r="5"/><path d="M39 12a4 4 0 0 1 4 4M39 7a9 9 0 0 1 9 9"/></svg><p class="t">Autonomous</p><p class="d">OEM and retrofit autonomy for haulage and earthmoving.</p></div><span class="go">READ GUIDE →</span></a>
 </div>
 </div></section>
 
 <section class="bleed how sec"><div class="wrap">
-<p class="kick">How we pick</p>
-<h2>Built for the jobsite, not the pitch deck.</h2>
-<p class="lead">Three steps behind every ranking on this site.</p>
+<p class="kick">How it works</p>
+<h2>Built by the people who run the gear.</h2>
+<p class="lead">A directory and review site for the construction, survey and mining world.</p>
 <div class="steps">
-<div class="step"><span class="n">1</span><h3>Real-world lens</h3><p>We judge tech by how it performs on jobsites, survey crews and mine sites, not by how it looks in a demo.</p></div>
-<div class="step"><span class="n">2</span><h3>Independent analysis</h3><p>Field data, specs and industry reporting. No manufacturer pays for placement or sees a review before it's published.</p></div>
-<div class="step"><span class="n">3</span><h3>Straight top 6</h3><p>A ranked shortlist, a comparison table and a short take on each pick, so you can decide fast.</p></div>
+<div class="step"><span class="n">1</span><h3>Search</h3><p>Filter companies by category, industry and the state or country they serve.</p></div>
+<div class="step"><span class="n">2</span><h3>Compare and read reviews</h3><p>See ratings and reviews from contractors, surveyors and mine crews. Every review is checked before it posts, and ratings are never for sale.</p></div>
+<div class="step"><span class="n">3</span><h3>Connect or share</h3><p>Reach out to the company, book an independent consult with our team, or leave a review to help the next crew.</p></div>
 </div>
 </div></section>
 
@@ -147,15 +163,17 @@ section.page-section:has(.ihp) .content-wrapper{padding:0 !important;max-width:n
 </div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap">
-<div class="ad"><div><p class="kick" style="color:var(--gold)">For manufacturers &amp; dealers</p><h2>Put your brand in front of buyers.</h2><p>Homepage, Industry News and marketplace category ad spots for manufacturers, dealers and service providers. Flat monthly pricing.</p></div><a class="btn1" href="/advertise">Advertise With Us →</a></div>
+<div class="two"><div class="ad"><div><p class="kick" style="color:var(--gold)">For companies</p><h2>Claim your free profile.</h2><p>Make sure buyers see the right info: services, service area, website and contact. Claimed profiles get a Verified badge.</p></div><a class="btn1" href="/list-your-company">List or Claim Free →</a></div><div class="ad"><div><p class="kick" style="color:var(--gold)">For manufacturers &amp; dealers</p><h2>Get in front of buyers.</h2><p>Premium profiles, Featured placement in your category or region, and ad spots across the directory, news and marketplace.</p></div><a class="btn1" href="/advertise">Advertise With Us →</a></div></div>
 </div></section>
 
 <section class="bleed cta"><div class="wrap">
 <p class="eyebrow">Straight answers</p>
 <h2>Weighing a big tech buy?</h2>
-<p>Get an independent second opinion before you sign, or tell us what you want reviewed next.</p>
-<div class="btns"><a class="btn1" href="/appointments">Book a Consultation →</a><a class="btn2" href="/solutions/request-a-review">Request a Review</a></div>
+<p>Not sure which vendor or system fits your fleet? Get an independent second opinion from people who have worked jobsites, survey crews and mine sites.</p>
+<div class="btns"><a class="btn1" href="/appointments">Book a Consultation →</a><a class="btn2" href="/directory">Browse the Directory</a></div>
 </div></section>
 
 </div>
 <script>(function(){function hh(){var h=document.querySelector('header#header,.header');var x=document.querySelector('.ihp');if(h&&x)x.style.setProperty('--hh',Math.round(h.getBoundingClientRect().height)+'px')}hh();addEventListener('load',hh);addEventListener('resize',hh)})();(function(){var U='https://raw.githubusercontent.com/IronandSignal/Iron-and-signal-news/main/news.json';function e(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}fetch(U,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var st=((j&&j.stories)||[]).filter(function(s){return /^https:\/\//.test(s.url||'')}).slice(0,3);if(st.length<3)return;var h='';st.forEach(function(s){var im=/^[0-9]+-[0-9a-f]+$/.test(s.image||'')?'<img src="https://images.unsplash.com/photo-'+s.image+'?auto=format&fit=crop&w=800&h=500&q=80" alt="" loading="lazy">':'';h+='<a class="nc" href="'+e(s.url)+'" target="_blank" rel="noopener">'+im+'<div class="nb"><span class="tg">'+e(s.category)+'</span><p class="tx">'+e(s.text)+'</p><span class="sr">'+e(s.source)+' &middot; '+e(s.date)+' &nearr;</span></div></a>'});var g=document.getElementById('ihp-news');if(g)g.innerHTML=h}).catch(function(){})})();</script>
+<script>(function(){var ST={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};var s=document.getElementById('ihp-st');if(s)Object.keys(ST).sort(function(a,b){return ST[a].localeCompare(ST[b])}).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=ST[k];s.appendChild(o)});
+fetch('https://raw.githubusercontent.com/IronandSignal/Iron-and-signal-news/main/directory.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){var C=j.companies||[];var n=document.getElementById('ihp-nc');if(n)n.textContent=C.length;document.querySelectorAll('.ihp .cchip[data-dcat]').forEach(function(a){var c=a.getAttribute('data-dcat');var k=C.filter(function(x){return x.categories.indexOf(c)>-1}).length;var em=a.querySelector('em');if(em)em.textContent=k})}).catch(function(){})})();</script>
