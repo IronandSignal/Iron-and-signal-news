@@ -1,0 +1,1267 @@
+{
+ "updated": "2026-12-04",
+ "categories": [
+  "Machine Control",
+  "Survey & GNSS",
+  "LiDAR & Scanning",
+  "Lasers & Levels",
+  "Drones",
+  "Software",
+  "Autonomy & Robotics",
+  "Layout & Field Robotics",
+  "Heavy Equipment",
+  "Mining Technology",
+  "Dealers & Service",
+  "Rental"
+ ],
+ "industries": [
+  "Construction",
+  "Survey & Geospatial",
+  "Mining",
+  "Utilities",
+  "Energy & Solar",
+  "Agriculture"
+ ],
+ "companies": [
+  {
+   "id": "allen-precision-equipment",
+   "name": "Allen Precision Equipment",
+   "website": "https://www.allenprecision.com",
+   "hq": "Duluth, GA",
+   "country": "United States",
+   "state": "GA",
+   "categories": [
+    "Dealers & Service",
+    "Survey & GNSS",
+    "Lasers & Levels"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction"
+   ],
+   "type": "Dealer",
+   "description": "Survey and construction instrument supplier with factory-authorized repair for multiple brands.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "asi-mining-epiroc",
+   "name": "ASI Mining (Epiroc)",
+   "website": "https://www.asimining.com",
+   "hq": "Mendon, UT",
+   "country": "United States",
+   "state": "UT",
+   "categories": [
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Technology",
+   "description": "Utah-born autonomy for mining haulage and support equipment, part of Epiroc.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "autodesk",
+   "name": "Autodesk",
+   "website": "https://www.autodesk.com",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Software"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Software",
+   "description": "Design and construction software including Civil 3D and Autodesk Construction Cloud.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "bentley-systems",
+   "name": "Bentley Systems",
+   "website": "https://www.bentley.com",
+   "hq": "Exton, PA",
+   "country": "United States",
+   "state": "PA",
+   "categories": [
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Mining",
+    "Utilities"
+   ],
+   "type": "Software",
+   "description": "Infrastructure engineering software for roads, rail, utilities, mining and geotechnical work.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "built-robotics",
+   "name": "Built Robotics",
+   "website": "https://www.builtrobotics.com",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Autonomy & Robotics",
+    "Layout & Field Robotics"
+   ],
+   "industries": [
+    "Energy & Solar",
+    "Construction"
+   ],
+   "type": "Technology",
+   "description": "Autonomous piling and construction robots, focused on utility-scale solar.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "carlson-software",
+   "name": "Carlson Software",
+   "website": "https://www.carlsonsw.com",
+   "hq": "Maysville, KY",
+   "country": "United States",
+   "state": "KY",
+   "categories": [
+    "Software",
+    "Survey & GNSS"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction",
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Survey, civil design, mining and machine control software, plus GNSS and data collectors.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "caterpillar",
+   "name": "Caterpillar",
+   "website": "https://www.cat.com",
+   "hq": "Irving, TX",
+   "country": "United States",
+   "state": "TX",
+   "categories": [
+    "Heavy Equipment",
+    "Machine Control",
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Construction",
+    "Mining",
+    "Energy & Solar"
+   ],
+   "type": "Manufacturer",
+   "description": "Construction and mining equipment with built-in grade technology and Cat MineStar autonomy and fleet systems.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "civ-robotics",
+   "name": "Civ Robotics",
+   "website": "https://www.civrobotics.com",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Layout & Field Robotics",
+    "Survey & GNSS"
+   ],
+   "industries": [
+    "Energy & Solar",
+    "Construction",
+    "Survey & Geospatial"
+   ],
+   "type": "Technology",
+   "description": "CivDot autonomous survey layout robots for large outdoor sites like solar farms and highways.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "deswik",
+   "name": "Deswik",
+   "website": "https://www.deswik.com",
+   "hq": "Brisbane",
+   "country": "Australia",
+   "state": "",
+   "categories": [
+    "Software",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Mine planning, scheduling and design software, part of Sandvik.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "dronedeploy",
+   "name": "DroneDeploy",
+   "website": "https://www.dronedeploy.com",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Drones",
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Energy & Solar",
+    "Agriculture"
+   ],
+   "type": "Software",
+   "description": "Reality capture software for drone, 360 and robot data across construction and energy sites.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "dusty-robotics",
+   "name": "Dusty Robotics",
+   "website": "https://www.dustyrobotics.com",
+   "hq": "Mountain View, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Layout & Field Robotics"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Technology",
+   "description": "FieldPrinter robots that print BIM layout directly onto building floors.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "epiroc",
+   "name": "Epiroc",
+   "website": "https://www.epiroc.com",
+   "hq": "Nacka",
+   "country": "Sweden",
+   "state": "",
+   "categories": [
+    "Heavy Equipment",
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining",
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Drill rigs, underground and surface mining equipment, rock tools and automation.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "faro-ametek",
+   "name": "FARO (AMETEK)",
+   "website": "https://www.faro.com",
+   "hq": "Lake Mary, FL",
+   "country": "United States",
+   "state": "FL",
+   "categories": [
+    "LiDAR & Scanning"
+   ],
+   "industries": [
+    "Construction",
+    "Survey & Geospatial"
+   ],
+   "type": "Manufacturer",
+   "description": "Terrestrial and mobile laser scanners and 3D measurement software.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "freefly-systems",
+   "name": "Freefly Systems",
+   "website": "https://freeflysystems.com",
+   "hq": "Woodinville, WA",
+   "country": "United States",
+   "state": "WA",
+   "categories": [
+    "Drones"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "US-built mapping and inspection drones for survey payloads.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "frontier-precision",
+   "name": "Frontier Precision",
+   "website": "https://frontierprecision.com",
+   "hq": "Bismarck, ND",
+   "country": "United States",
+   "state": "ND",
+   "categories": [
+    "Dealers & Service",
+    "Survey & GNSS",
+    "Drones",
+    "Rental"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction",
+    "Utilities",
+    "Agriculture"
+   ],
+   "type": "Dealer",
+   "description": "Trimble survey, mapping, construction and drone dealer with rentals, training and service centers across the western US.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "ND",
+    "MN",
+    "MT",
+    "WY",
+    "UT",
+    "CO",
+    "ID",
+    "OR",
+    "WA",
+    "AK",
+    "HI",
+    "AZ"
+   ]
+  },
+  {
+   "id": "herc-rentals",
+   "name": "Herc Rentals",
+   "website": "https://www.hercrentals.com",
+   "hq": "Bonita Springs, FL",
+   "country": "United States",
+   "state": "FL",
+   "categories": [
+    "Rental"
+   ],
+   "industries": [
+    "Construction",
+    "Utilities",
+    "Energy & Solar"
+   ],
+   "type": "Rental",
+   "description": "Equipment rental and specialty solutions across North America.",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "hexagon-mining",
+   "name": "Hexagon Mining",
+   "website": "https://hexagon.com",
+   "hq": "Stockholm",
+   "country": "Sweden",
+   "state": "",
+   "categories": [
+    "Mining Technology",
+    "Software"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Mine planning, operations, safety and collision avoidance solutions from Hexagon.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "hilti",
+   "name": "Hilti",
+   "website": "https://www.hilti.com",
+   "hq": "Schaan",
+   "country": "Liechtenstein",
+   "state": "",
+   "categories": [
+    "Lasers & Levels",
+    "Layout & Field Robotics"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Tools and jobsite tech including layout total stations, lasers and BIM-to-field layout systems.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "hitachi-construction-machinery",
+   "name": "Hitachi Construction Machinery",
+   "website": "https://www.hitachicm.com",
+   "hq": "Tokyo",
+   "country": "Japan",
+   "state": "",
+   "categories": [
+    "Heavy Equipment",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Manufacturer",
+   "description": "Hydraulic excavators, wheel loaders and mining machines.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "hp-siteprint",
+   "name": "HP SitePrint",
+   "website": "https://www.hp.com",
+   "hq": "Palo Alto, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Layout & Field Robotics"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Technology",
+   "description": "Robotic floor layout printer from HP that marks lines, arcs and text from CAD and BIM files.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "inspired-flight",
+   "name": "Inspired Flight",
+   "website": "https://inspiredflight.com",
+   "hq": "San Luis Obispo, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Drones"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction",
+    "Utilities"
+   ],
+   "type": "Manufacturer",
+   "description": "US-made heavy-lift drones for LiDAR, mapping and inspection payloads.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "john-deere-construction",
+   "name": "John Deere Construction",
+   "website": "https://www.deere.com",
+   "hq": "Moline, IL",
+   "country": "United States",
+   "state": "IL",
+   "categories": [
+    "Heavy Equipment",
+    "Machine Control"
+   ],
+   "industries": [
+    "Construction",
+    "Agriculture"
+   ],
+   "type": "Manufacturer",
+   "description": "Construction and forestry equipment with factory grade control and guidance options.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "johnson-level-tool",
+   "name": "Johnson Level & Tool",
+   "website": "https://www.johnsonlevel.com",
+   "hq": "Mequon, WI",
+   "country": "United States",
+   "state": "WI",
+   "categories": [
+    "Lasers & Levels"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Levels, rotary lasers and layout tools for contractors and trades.",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "komatsu",
+   "name": "Komatsu",
+   "website": "https://www.komatsu.com",
+   "hq": "Tokyo",
+   "country": "Japan",
+   "state": "",
+   "categories": [
+    "Heavy Equipment",
+    "Machine Control",
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Manufacturer",
+   "description": "Construction and mining equipment, intelligent machine control dozers and excavators, autonomous haulage and Smart Construction software.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "leica-geosystems-hexagon",
+   "name": "Leica Geosystems (Hexagon)",
+   "website": "https://leica-geosystems.com",
+   "hq": "Heerbrugg",
+   "country": "Switzerland",
+   "state": "",
+   "categories": [
+    "Survey & GNSS",
+    "LiDAR & Scanning",
+    "Machine Control",
+    "Lasers & Levels",
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Survey & Geospatial",
+    "Mining",
+    "Utilities"
+   ],
+   "type": "Manufacturer",
+   "description": "Swiss maker of total stations, GNSS, laser scanners, machine control and site lasers, part of Hexagon.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "liebherr",
+   "name": "Liebherr",
+   "website": "https://www.liebherr.com",
+   "hq": "Bulle",
+   "country": "Switzerland",
+   "state": "",
+   "categories": [
+    "Heavy Equipment",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Manufacturer",
+   "description": "Earthmoving, crane and large mining equipment, including haul trucks and excavators.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "minesense",
+   "name": "MineSense",
+   "website": "https://minesense.com",
+   "hq": "Vancouver, BC",
+   "country": "Canada",
+   "state": "",
+   "categories": [
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Technology",
+   "description": "Sensor-based ore sorting and grade monitoring on shovels and conveyors.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "modular-mining-komatsu",
+   "name": "Modular Mining (Komatsu)",
+   "website": "https://www.modularmining.com",
+   "hq": "Tucson, AZ",
+   "country": "United States",
+   "state": "AZ",
+   "categories": [
+    "Mining Technology",
+    "Software"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Fleet management and mine operations software for surface and underground mines.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "navvis",
+   "name": "NavVis",
+   "website": "https://www.navvis.com",
+   "hq": "Munich",
+   "country": "Germany",
+   "state": "",
+   "categories": [
+    "LiDAR & Scanning"
+   ],
+   "industries": [
+    "Construction",
+    "Survey & Geospatial"
+   ],
+   "type": "Manufacturer",
+   "description": "Wearable and mobile mapping scanners plus a digital twin platform for buildings and sites.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "ouster",
+   "name": "Ouster",
+   "website": "https://ouster.com",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "LiDAR & Scanning",
+    "Autonomy & Robotics"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Manufacturer",
+   "description": "Digital lidar sensors and perception software used in robotics, autonomy and smart infrastructure.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "pix4d",
+   "name": "Pix4D",
+   "website": "https://www.pix4d.com",
+   "hq": "Lausanne",
+   "country": "Switzerland",
+   "state": "",
+   "categories": [
+    "Software",
+    "Drones"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Construction",
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Photogrammetry software that turns drone and ground imagery into maps and 3D models.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "procore",
+   "name": "Procore",
+   "website": "https://www.procore.com",
+   "hq": "Carpinteria, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Software"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Software",
+   "description": "Construction management platform for project, financial and field workflows.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "pronto",
+   "name": "Pronto",
+   "website": "https://www.pronto.ai",
+   "hq": "San Francisco, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Autonomy & Robotics"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Technology",
+   "description": "Retrofit autonomy for haul trucks and off-road equipment. Acquired SafeAI.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "propeller-aero",
+   "name": "Propeller Aero",
+   "website": "https://www.propelleraero.com",
+   "hq": "Sydney",
+   "country": "Australia",
+   "state": "",
+   "categories": [
+    "Drones",
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Drone survey platform and PPK ground control for earthworks, aggregates and mining.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "rct",
+   "name": "RCT",
+   "website": "https://www.rct-global.com",
+   "hq": "Perth",
+   "country": "Australia",
+   "state": "",
+   "categories": [
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Technology",
+   "description": "Remote control, teleoperation and automation for mining machines.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "riegl",
+   "name": "RIEGL",
+   "website": "https://www.riegl.com",
+   "hq": "Horn",
+   "country": "Austria",
+   "state": "",
+   "categories": [
+    "LiDAR & Scanning"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Mining",
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Airborne, mobile and terrestrial laser scanners for survey and mining.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "sandvik-mining-and-rock-solutions",
+   "name": "Sandvik Mining and Rock Solutions",
+   "website": "https://www.home.sandvik",
+   "hq": "Stockholm",
+   "country": "Sweden",
+   "state": "",
+   "categories": [
+    "Heavy Equipment",
+    "Autonomy & Robotics",
+    "Mining Technology"
+   ],
+   "industries": [
+    "Mining",
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Underground mining and rock excavation equipment, AutoMine automation and mine planning software.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "sitech-intermountain",
+   "name": "SITECH Intermountain",
+   "website": "https://sitech-im.com",
+   "hq": "Salt Lake City, UT",
+   "country": "United States",
+   "state": "UT",
+   "categories": [
+    "Dealers & Service",
+    "Machine Control"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Dealer",
+   "description": "Trimble and Cat machine control dealer with install, training and field service across Utah and nearby areas.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "UT",
+    "WY",
+    "NV"
+   ]
+  },
+  {
+   "id": "sitech-rocky-mountain",
+   "name": "SITECH Rocky Mountain",
+   "website": "https://sitechrockymtn.com",
+   "hq": "Colorado",
+   "country": "United States",
+   "state": "CO",
+   "categories": [
+    "Dealers & Service",
+    "Machine Control"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Dealer",
+   "description": "Trimble machine control and construction software dealer with local sales, install and training.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "CO"
+   ]
+  },
+  {
+   "id": "skydio",
+   "name": "Skydio",
+   "website": "https://www.skydio.com",
+   "hq": "San Mateo, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Drones"
+   ],
+   "industries": [
+    "Construction",
+    "Utilities",
+    "Survey & Geospatial"
+   ],
+   "type": "Manufacturer",
+   "description": "US-made autonomous drones and docks for inspection, mapping and site monitoring.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "spectra-precision-tools-precisional",
+   "name": "Spectra Precision Tools (Precisional)",
+   "website": "https://www.precisional.com",
+   "hq": "United States",
+   "country": "United States",
+   "state": "",
+   "categories": [
+    "Lasers & Levels"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Rotating lasers, pipe lasers, levels and alignment tools for general and underground construction.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "sunbelt-rentals",
+   "name": "Sunbelt Rentals",
+   "website": "https://www.sunbeltrentals.com",
+   "hq": "Fort Mill, SC",
+   "country": "United States",
+   "state": "SC",
+   "categories": [
+    "Rental"
+   ],
+   "industries": [
+    "Construction",
+    "Utilities",
+    "Energy & Solar"
+   ],
+   "type": "Rental",
+   "description": "Equipment and tool rental across North America and the UK.",
+   "countries": [
+    "United States",
+    "Canada",
+    "United Kingdom"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "teleo",
+   "name": "Teleo",
+   "website": "https://teleo.ai",
+   "hq": "Palo Alto, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Autonomy & Robotics"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Technology",
+   "description": "Retrofit kits that let operators run standard heavy equipment remotely and supervise multiple machines.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "topcon-positioning-systems",
+   "name": "Topcon Positioning Systems",
+   "website": "https://www.topconpositioning.com",
+   "hq": "Livermore, CA",
+   "country": "United States",
+   "state": "CA",
+   "categories": [
+    "Machine Control",
+    "Survey & GNSS",
+    "Lasers & Levels",
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Survey & Geospatial",
+    "Agriculture"
+   ],
+   "type": "Manufacturer",
+   "description": "Machine control, GNSS, total stations, lasers and field software for construction, survey and agriculture.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "trimble",
+   "name": "Trimble",
+   "website": "https://www.trimble.com",
+   "hq": "Westminster, CO",
+   "country": "United States",
+   "state": "CO",
+   "categories": [
+    "Machine Control",
+    "Survey & GNSS",
+    "LiDAR & Scanning",
+    "Software"
+   ],
+   "industries": [
+    "Construction",
+    "Survey & Geospatial",
+    "Mining",
+    "Utilities",
+    "Agriculture"
+   ],
+   "type": "Manufacturer",
+   "description": "Positioning, machine control, survey instruments and construction software, sold and supported through a worldwide dealer network that includes SITECH.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "unicontrol",
+   "name": "Unicontrol",
+   "website": "https://unicontrol.com",
+   "hq": "Odense",
+   "country": "Denmark",
+   "state": "",
+   "categories": [
+    "Machine Control"
+   ],
+   "industries": [
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Danish 3D machine control for excavators and other earthmoving machines, now part of the Spectra Precision family under Precisional.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "united-rentals",
+   "name": "United Rentals",
+   "website": "https://www.unitedrentals.com",
+   "hq": "Stamford, CT",
+   "country": "United States",
+   "state": "CT",
+   "categories": [
+    "Rental"
+   ],
+   "industries": [
+    "Construction",
+    "Utilities",
+    "Energy & Solar"
+   ],
+   "type": "Rental",
+   "description": "Equipment rental network across North America, including trench, power and specialty tools.",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "volvo-construction-equipment",
+   "name": "Volvo Construction Equipment",
+   "website": "https://www.volvoce.com",
+   "hq": "Gothenburg",
+   "country": "Sweden",
+   "state": "",
+   "categories": [
+    "Heavy Equipment"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Manufacturer",
+   "description": "Excavators, wheel loaders, articulated haulers and compact equipment, including electric models.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "wenco-international-mining-systems",
+   "name": "Wenco International Mining Systems",
+   "website": "https://www.wencomine.com",
+   "hq": "Richmond, BC",
+   "country": "Canada",
+   "state": "",
+   "categories": [
+    "Mining Technology",
+    "Software"
+   ],
+   "industries": [
+    "Mining"
+   ],
+   "type": "Software",
+   "description": "Mine fleet management, high-precision guidance and analytics, part of Hitachi Construction Machinery.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "wheeler-machinery-co",
+   "name": "Wheeler Machinery Co.",
+   "website": "https://www.wheelercat.com",
+   "hq": "Salt Lake City, UT",
+   "country": "United States",
+   "state": "UT",
+   "categories": [
+    "Dealers & Service",
+    "Heavy Equipment"
+   ],
+   "industries": [
+    "Construction",
+    "Mining"
+   ],
+   "type": "Dealer",
+   "description": "Caterpillar equipment dealer for sales, rentals, parts and service in Utah.",
+   "countries": [
+    "United States"
+   ],
+   "states": [
+    "UT"
+   ]
+  },
+  {
+   "id": "wingtra",
+   "name": "Wingtra",
+   "website": "https://wingtra.com",
+   "hq": "Zurich",
+   "country": "Switzerland",
+   "state": "",
+   "categories": [
+    "Drones"
+   ],
+   "industries": [
+    "Survey & Geospatial",
+    "Mining",
+    "Construction"
+   ],
+   "type": "Manufacturer",
+   "description": "Fixed-wing VTOL survey drones for large-area mapping.",
+   "countries": [
+    "Global"
+   ],
+   "states": [
+    "ALL"
+   ]
+  }
+ ]
+}
