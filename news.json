@@ -1,78 +1,78 @@
 {
-  "week": "Week of Dec 7, 2026",
-  "updated": "2026-12-07",
+  "week": "Week of Dec 14, 2026",
+  "updated": "2026-12-14",
   "stories": [
     {
-      "category": "Construction",
-      "url": "https://enr.com/articles/64436-facing-labor-shortage-contractors-add-8-000-workers-overall-in-november",
-      "image": "1768926968986-a88590ce5025",
-      "text": "Contractors added roughly 8,000 jobs in November even as the wider economy shed positions, and economists expect worker shortages to drag into 2027.",
-      "source": "ENR",
-      "date": "Dec 4"
-    },
-    {
-      "category": "Construction",
-      "url": "https://www.enr.com/articles/64426-24m-settlement-reached-after-michigan-battery-plant-project-collapses",
-      "image": "1527335988388-b40ee248d80c",
-      "text": "Gotion will keep about $24M in Michigan grants and hand nearly 300 acres to the state, ending the fight over its abandoned $2.4B battery plant.",
-      "source": "ENR",
-      "date": "Dec 4"
-    },
-    {
       "category": "Heavy Civil",
-      "url": "https://www.enr.com/articles/64416-ambitious-gulf-nations-rail-network-chugging-forward",
-      "image": "1608638917537-391a062ac096",
-      "text": "The 2,100-km rail network linking six Gulf states is now about 56% built, though labor shortages and rising costs remain big risks.",
+      "url": "https://enr.com/articles/64535-kiewit-set-to-proceed-on-first-us-commercial-scale-gas-power-plant-with-ccs",
+      "image": "1765493532700-b80f296d2749",
+      "text": "Kiewit will build Broadwing Energy, a 400-MW Illinois gas plant designed to capture and bury most of its carbon, backed by $2.9B in debt.",
       "source": "ENR",
-      "date": "Dec 1"
+      "date": "Dec 13"
+    },
+    {
+      "category": "Construction",
+      "url": "https://www.enr.com/articles/64526-mcgough-construction-chosen-for-500m-south-dakota-hospital",
+      "image": "1678740386174-5b267bbf258b",
+      "text": "McGough landed the general contract for Sanford's $500M Rapid City medical center, with heavy work starting in 2027 and opening targeted for 2030.",
+      "source": "ENR",
+      "date": "Dec 11"
+    },
+    {
+      "category": "Construction",
+      "url": "https://enr.com/articles/64530-congress-sends-building-codes-bill-to-presidents-desk",
+      "image": "1715695938540-b0388f4e759f",
+      "text": "Congress cleared a bill that again ties FEMA mitigation funding to adopting recent building codes, and it now heads to the president for signature.",
+      "source": "ENR",
+      "date": "Dec 11"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/nvidia-geonemo-helps-developers-build-agents-to-speed-geospatial-intelligence-from-earth-to-orbit/",
-      "image": "1708738793054-32b71e3fc822",
-      "text": "NVIDIA released GeoNeMo, an open toolkit for building geospatial AI models and agents, with Esri, AWS, Cesium and Planet among early partners.",
+      "url": "https://www.geoweeknews.com/articles/satvu-releases-first-images-from-hotsat-3-as-demand-for-thermal-intelligence-outpaces-supply/",
+      "image": "1460186136353-977e9d6085a1",
+      "text": "SatVu shared first thermal images from its new HotSat-3 satellite, doubling capacity as it books over £28M in contracts and plans a January raise.",
       "source": "Geo Week News",
-      "date": "Dec 2"
+      "date": "Dec 9"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/esri-uk-and-oxfordshire-county-council-create-digital-hub-for-faster-strategic-planning-in-england/",
-      "image": "1790685648152-b1b5f9ad0641",
-      "text": "Esri UK and Oxfordshire are building a £2.4M-funded spatial data hub to help English councils plan across boundaries, targeting a February 2027 launch.",
+      "url": "https://www.geoweeknews.com/articles/new-national-bodemdalingskaart-gives-everyone-access-to-billions-of-satellite-measurements/",
+      "image": "1574980362852-67795d06a31b",
+      "text": "The Netherlands launched a free national subsidence map built from billions of radar satellite readings, refreshed quarterly and showing uncertainty for each cell.",
       "source": "Geo Week News",
-      "date": "Dec 2"
+      "date": "Dec 9"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/now-vision-closes-e2-million-pre-seed-round-led-by-techshop-capita/",
-      "image": "1466803136990-7c174b34ff32",
-      "text": "Italian startup Now Vision raised €2M to grow its AI jobsite-monitoring software in Italy and the UK and connect it with ERP tools.",
+      "url": "https://www.geoweeknews.com/articles/allen-company-surveying-welcomes-the-i-f-rooks-team-to-expand-lidar-and-photogrammetry-services/",
+      "image": "1762707867281-2ffc60c8bbb3",
+      "text": "Florida surveyor Allen & Company took over I.F. Rooks' lidar and photogrammetry crew and gear, gaining FDOT prequalification for aerial mapping work.",
       "source": "Geo Week News",
-      "date": "Dec 2"
+      "date": "Dec 9"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/",
-      "image": "1706332285596-810bed361a8a",
-      "text": "Barrick suspended work at its Reko Diq copper-gold project in Pakistan after an armed attack on a camp killed eight workers.",
+      "url": "https://www.northernminer.com/news/rio-tintos-2-9b-expansion-takes-kennecott-to-2041/1003898856/",
+      "image": "1571223641822-b82408a0e705",
+      "text": "Rio Tinto plans a $2.9B pit expansion at Kennecott to keep the Utah copper mine running to 2041, partly funded by a Franco-Nevada silver stream.",
       "source": "Northern Miner",
-      "date": "Dec 5"
+      "date": "Dec 9"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/bhp-and-lundin-approve-8-7b-vicuna-as-costs-climb/1003898652/",
-      "image": "1690897606066-0aa88b849203",
-      "text": "BHP and Lundin Mining greenlit stage one of Argentina's Vicuña copper project, now pegged at $8.7B, with first output aimed for late 2030.",
+      "url": "https://www.northernminer.com/regulatory-issues/gold-fields-drops-26b-bid-for-australias-top-gold-miner/1003898824/",
+      "image": "1762463176312-1757d5125c85",
+      "text": "Gold Fields walked away from its roughly US$26B pursuit of Northern Star after the Australian producer refused to open talks or share its books.",
       "source": "Northern Miner",
-      "date": "Dec 4"
+      "date": "Dec 8"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/",
-      "image": "1720637595047-107c9b50e818",
-      "text": "Santacruz Silver agreed to buy Southern Silver in an all-stock deal worth about C$205M, adding the Cerro Las Minitas project in Durango.",
+      "url": "https://northernminer.com/commodities-markets/gold-could-rebound-20-in-2027-world-gold-council/1003903373",
+      "image": "1718752773168-a44aa1601ddd",
+      "text": "After gold's steepest slide in over a decade, the World Gold Council sees a possible 10–20% recovery in 2027 if central banks ease rates.",
       "source": "Northern Miner",
-      "date": "Dec 4"
+      "date": "Dec 11"
     }
   ]
 }
