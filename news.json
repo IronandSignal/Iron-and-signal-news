@@ -1,78 +1,78 @@
 {
-  "week": "Week of Dec 14, 2026",
-  "updated": "2026-12-14",
+  "week": "Week of Dec 21, 2026",
+  "updated": "2026-12-21",
   "stories": [
     {
+      "category": "Construction",
+      "url": "https://www.equipmentworld.com/business/article/16582456/epa-eliminates-diesel-engine-derate-requirement-for-2027",
+      "image": "1787841012445-965867fd62fe",
+      "text": "EPA scrapped the rule that slows or stops diesel machines when DEF runs out; from model year 2027, operators get warnings instead.",
+      "source": "Equipment World",
+      "date": "Dec 18"
+    },
+    {
+      "category": "Construction",
+      "url": "https://www.equipmentworld.com/market-pulse/article/16582069/abc-economist-no-recession-in-2027",
+      "image": "1746364742672-c6383331b032",
+      "text": "ABC's chief economist expects the economy to avoid recession in 2027, with data center and power work strong while warehouses stay overbuilt.",
+      "source": "Equipment World",
+      "date": "Dec 17"
+    },
+    {
       "category": "Heavy Civil",
-      "url": "https://enr.com/articles/64535-kiewit-set-to-proceed-on-first-us-commercial-scale-gas-power-plant-with-ccs",
-      "image": "1765493532700-b80f296d2749",
-      "text": "Kiewit will build Broadwing Energy, a 400-MW Illinois gas plant designed to capture and bury most of its carbon, backed by $2.9B in debt.",
+      "url": "https://enr.com/articles/64566-arkansas-2825m-i-49-bridge-nears-critical-lift",
+      "image": "1763798709709-ef54e8bad856",
+      "text": "Arkansas' $282.5M I-49 river crossing near Fort Smith is past halfway, on budget, and preparing a tricky spring strand-jack lift over the channel.",
       "source": "ENR",
-      "date": "Dec 13"
-    },
-    {
-      "category": "Construction",
-      "url": "https://www.enr.com/articles/64526-mcgough-construction-chosen-for-500m-south-dakota-hospital",
-      "image": "1678740386174-5b267bbf258b",
-      "text": "McGough landed the general contract for Sanford's $500M Rapid City medical center, with heavy work starting in 2027 and opening targeted for 2030.",
-      "source": "ENR",
-      "date": "Dec 11"
-    },
-    {
-      "category": "Construction",
-      "url": "https://enr.com/articles/64530-congress-sends-building-codes-bill-to-presidents-desk",
-      "image": "1715695938540-b0388f4e759f",
-      "text": "Congress cleared a bill that again ties FEMA mitigation funding to adopting recent building codes, and it now heads to the president for signature.",
-      "source": "ENR",
-      "date": "Dec 11"
+      "date": "Dec 21"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/satvu-releases-first-images-from-hotsat-3-as-demand-for-thermal-intelligence-outpaces-supply/",
-      "image": "1460186136353-977e9d6085a1",
-      "text": "SatVu shared first thermal images from its new HotSat-3 satellite, doubling capacity as it books over £28M in contracts and plans a January raise.",
-      "source": "Geo Week News",
-      "date": "Dec 9"
+      "url": "https://www.equipmentworld.com/business/mergers-acquisitions/article/16581662/trimble-to-sell-transportation-logistics-businesses-for-22b",
+      "image": "1766830110938-0ea8a6d78ecb",
+      "text": "Trimble is selling its transportation, logistics and map units in two cash deals worth $2.2B, sharpening its focus on construction technology.",
+      "source": "Equipment World",
+      "date": "Dec 16"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/new-national-bodemdalingskaart-gives-everyone-access-to-billions-of-satellite-measurements/",
-      "image": "1574980362852-67795d06a31b",
-      "text": "The Netherlands launched a free national subsidence map built from billions of radar satellite readings, refreshed quarterly and showing uncertainty for each cell.",
+      "url": "https://www.geoweeknews.com/articles/from-point-clouds-to-cad-can-ai-reunite-measurement-and-interpretation/",
+      "image": "1661945072487-bf771c03851c",
+      "text": "AI can already draft some CAD linework from point clouds, experts say, but survey-grade deliverables still need human review and solid control.",
       "source": "Geo Week News",
-      "date": "Dec 9"
+      "date": "Dec 16"
     },
     {
       "category": "Geospatial",
-      "url": "https://www.geoweeknews.com/articles/allen-company-surveying-welcomes-the-i-f-rooks-team-to-expand-lidar-and-photogrammetry-services/",
-      "image": "1762707867281-2ffc60c8bbb3",
-      "text": "Florida surveyor Allen & Company took over I.F. Rooks' lidar and photogrammetry crew and gear, gaining FDOT prequalification for aerial mapping work.",
+      "url": "https://www.geoweeknews.com/articles/how-lightning-intelligence-is-helping-teams-respond-to-wildfire-risk/",
+      "image": "1516243447327-e442219fea5a",
+      "text": "Fire Neural Network pairs ground lightning sensors with AI and mapping to flag strikes likely to spark wildfires, feeding alerts into Esri tools.",
       "source": "Geo Week News",
-      "date": "Dec 9"
+      "date": "Dec 16"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/news/rio-tintos-2-9b-expansion-takes-kennecott-to-2041/1003898856/",
-      "image": "1571223641822-b82408a0e705",
-      "text": "Rio Tinto plans a $2.9B pit expansion at Kennecott to keep the Utah copper mine running to 2041, partly funded by a Franco-Nevada silver stream.",
-      "source": "Northern Miner",
-      "date": "Dec 9"
+      "url": "https://www.miningweekly.com/article/rio-tinto-announces-plans-to-unlock-12bn-in-capital-2026-12-14",
+      "image": "1610375461246-83df859d849d",
+      "text": "Rio Tinto aims to free about $12B through asset sales, putting $4B more into copper growth toward a one-million-ton 2030 target.",
+      "source": "Mining Weekly",
+      "date": "Dec 14"
     },
     {
       "category": "Mining",
-      "url": "https://www.northernminer.com/regulatory-issues/gold-fields-drops-26b-bid-for-australias-top-gold-miner/1003898824/",
-      "image": "1762463176312-1757d5125c85",
-      "text": "Gold Fields walked away from its roughly US$26B pursuit of Northern Star after the Australian producer refused to open talks or share its books.",
+      "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/",
+      "image": "1559774945-138787f3a94e",
+      "text": "With its underground mine ramping slowly, Codelco is studying keeping Chuquicamata's open pit running nine more years, to 2038.",
       "source": "Northern Miner",
-      "date": "Dec 8"
+      "date": "Dec 17"
     },
     {
       "category": "Mining",
-      "url": "https://northernminer.com/commodities-markets/gold-could-rebound-20-in-2027-world-gold-council/1003903373",
-      "image": "1718752773168-a44aa1601ddd",
-      "text": "After gold's steepest slide in over a decade, the World Gold Council sees a possible 10–20% recovery in 2027 if central banks ease rates.",
+      "url": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/",
+      "image": "1591200834528-4050ce99fe78",
+      "text": "Sprott's physical uranium trust is in advanced talks to absorb London-listed Yellow Cake, forming a roughly $10B holder of uranium.",
       "source": "Northern Miner",
-      "date": "Dec 11"
+      "date": "Dec 18"
     }
   ]
 }
